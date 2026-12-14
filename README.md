@@ -69,8 +69,8 @@
 ## 💬 پشتیبانی و ارتباط
 
 اگر سوال، پیشنهاد یا مشکلی دارید، می‌توانید از طریق راه‌های زیر با ما در تماس باشید:
-- 📢 **کانال تلگرام**: [@YOUR_TELEGRAM](https://t.me/YOUR_TELEGRAM)
-- 📧 **ایمیل**: [your-email@example.com](mailto:your-email@example.com)
+- 📢 **کانال تلگرام**: [@YOUR_TELEGRAM](apticteam)
+- 📧 **ایمیل**: [your-email@example.com](mailto: dlstappsupport@gmail.com)
 
 ---
 
