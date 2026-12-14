@@ -1,4 +1,4 @@
-u<div align="center">
+<div align="center">
   <img src="assets/logo.png" alt="Dlst Logo" width="120" />
   <h1>Dlst | دانلودر هوشمند رسانه</h1>
   <p><strong>دانلود سریع و آسان ویدیو، عکس و موسیقی از محبوب‌ترین پلتفرم‌های جهان</strong></p>
