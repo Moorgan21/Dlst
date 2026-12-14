@@ -1,4 +1,4 @@
-<div align="center">
+u<div align="center">
   <img src="assets/logo.png" alt="Dlst Logo" width="120" />
   <h1>Dlst | دانلودر هوشمند رسانه</h1>
   <p><strong>دانلود سریع و آسان ویدیو، عکس و موسیقی از محبوب‌ترین پلتفرم‌های جهان</strong></p>
@@ -69,8 +69,8 @@
 ## 💬 پشتیبانی و ارتباط
 
 اگر سوال، پیشنهاد یا مشکلی دارید، می‌توانید از طریق راه‌های زیر با ما در تماس باشید:
-- 📢 **کانال تلگرام**: [@YOUR_TELEGRAM](apticteam)
-- 📧 **ایمیل**: [your-email@example.com](mailto: dlstappsupport@gmail.com)
+- 📢 **کانال تلگرام**: [@apticteam](https://t.me/apticteam)
+- 📧 **ایمیل**: [dlstsupport@gmail.com](mailto: dlstsupport@gmail.com)
 
 ---
 
