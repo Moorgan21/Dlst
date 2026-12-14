@@ -51,9 +51,9 @@
 *(در اینجا می‌توانید چند اسکرین‌شات از محیط اپلیکیشن قرار دهید)*
 
 <p align="center">
-  <img src="assets/screenshot1.jpg" width="200" />
-  <img src="assets/screenshot2.jpg" width="200" />
-  <img src="assets/screenshot3.jpg" width="200" />
+  <img src="assets/screenshot1.png" width="200" />
+  <img src="assets/screenshot2.png" width="200" />
+  <img src="assets/screenshot3.png" width="200" />
 </p>
 
 ---
