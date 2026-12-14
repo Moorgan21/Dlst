@@ -70,8 +70,7 @@ u<div align="center">
 
 اگر سوال، پیشنهاد یا مشکلی دارید، می‌توانید از طریق راه‌های زیر با ما در تماس باشید:
 - 📢 **کانال تلگرام**: [@apticteam](https://t.me/apticteam)
-- 📧 **ایمیل**: [dlstsupport@gmail.com](mailto: dlstsupport@gmail.com)
-
+- 📧 **ایمیل**: [dlstsupport@gmail.com](mailto:dlstsupport@gmail.com)
 ---
 
 <div align="center">
